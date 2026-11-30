@@ -1,0 +1,30 @@
+Dealer's Life 2 Trainer - Kurulum ve Kullanim
+================================================
+
+Bu trainer BepInEx 5 (Mono) uzerinde calisir ve oyunun kurulu oldugu klasore
+zaten yerlestirilmis durumdadir:
+  C:\Program Files (x86)\Steam\steamapps\common\DealersLife2\BepInEx\plugins\DL2Trainer\DL2Trainer.dll
+
+Yeniden kurmak / baska bir bilgisayara tasimak icin:
+1. BepInEx 5.4.x (Mono, win_x64) paketini indirip oyunun ana klasorune
+   (DealersLife2.exe'nin yaninda) cikart.
+2. Bu klasordeki DL2Trainer.dll dosyasini
+   <OyunKlasoru>\BepInEx\plugins\DL2Trainer\DL2Trainer.dll olarak kopyala.
+3. Oyunu baslat.
+
+Kullanim:
+- Oyun icinde CTRL + F9 tusuna basarak trainer penceresini ac/kapat.
+- Sekmeler: Ekonomi, Oyuncu, Dukkan, Urunler, Gun/Musteri, Urun Ver,
+  Ekstra (calisan/ev esyasi/God Mode), Gelismis (asla kaybetme, hiz
+  kontrolu, gorev bitirme, acik artirma oto-kazanma), Bolge/Zorluk.
+- Ayarlar (toggle'lar) oyunu normal kapattiginda otomatik kaydedilir,
+  bir sonraki acilista hatirlanir.
+- "Save Dosyalarini Yedekle" butonu ile riskli denemelerden once
+  save dosyalarini yedekleyebilirsin.
+
+Kaynak kod: Plugin.cs (C#, BepInEx plugin).
+Derlemek icin: DL2Trainer.csproj dosyasindaki HintPath'leri kendi
+oyun kurulum yoluna gore duzenleyip "dotnet build -c Release" calistir.
+
+Not: Bu trainer tek oyunculu bir oyun icin yazilmistir, sadece kendi
+save dosyalarinizi/oyun oturumunuzu etkiler.
